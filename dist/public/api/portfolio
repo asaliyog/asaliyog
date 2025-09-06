@@ -1,0 +1,27 @@
+{
+  "projects": [
+    {
+      "id": "1",
+      "title": "Personal Portfolio Website",
+      "description": "A modern, responsive portfolio site built with React and TypeScript",
+      "longDescription": "A comprehensive portfolio website featuring a clean design, blog integration, and responsive layout. Built with modern web technologies and optimized for performance.",
+      "technologies": ["React", "TypeScript", "Tailwind CSS", "Node.js"],
+      "githubUrl": "https://github.com/username/portfolio",
+      "liveUrl": "https://yourportfolio.com",
+      "featured": true,
+      "date": "2024-01-15",
+      "category": "Web Development"
+    },
+    {
+      "id": "2",
+      "title": "Task Management App",
+      "description": "A collaborative task management application with real-time updates",
+      "longDescription": "A full-stack task management solution with user authentication, real-time collaboration, and intuitive project organization.",
+      "technologies": ["React", "Express.js", "PostgreSQL", "Socket.io"],
+      "githubUrl": "https://github.com/username/taskapp",
+      "featured": false,
+      "date": "2023-11-20",
+      "category": "Full Stack"
+    }
+  ]
+}
